@@ -1,0 +1,10 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+lightgbm
+implicit
+sentence-transformers
+tqdm
+jupyter
